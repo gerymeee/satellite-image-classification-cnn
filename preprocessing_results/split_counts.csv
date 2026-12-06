@@ -1,0 +1,6 @@
+class,original,training,validation,testing,unique
+cloudy,1500,1200,150,150,1500
+desert,1131,874,109,109,1092
+green_area,1500,1200,150,150,1500
+water,1500,1200,150,150,1500
+TOTAL,5631,4474,559,559,5592

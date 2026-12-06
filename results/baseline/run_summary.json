@@ -1,0 +1,16 @@
+{
+    "experiment": "baseline",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "dropout": 0.5,
+    "epochs_trained": 48,
+    "best_epoch": 38,
+    "training_accuracy": 0.9626732468605042,
+    "training_loss": 0.11056682467460632,
+    "validation_accuracy": 0.9624329209327698,
+    "validation_loss": 0.09057792276144028,
+    "total_parameters": 3305668,
+    "backend": "torch",
+    "keras_version": "3.16.0",
+    "torch_version": "2.7.1+cu118"
+}

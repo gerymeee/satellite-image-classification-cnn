@@ -1,0 +1,41 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset and downloaded archives
+/dataset/
+/archive.zip
+*.zip
+
+# Model checkpoints and weights
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Temporary duplicate export
+/results for gpt/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Personal academic submissions (keep locally)
+/Vega Laboratory Activity #6 - CNN Image Classification.docx
+/Vega Laboratory Activity #6 - CNN Image Classification.pdf
+
+# OS and editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+.vscode/
+.idea/

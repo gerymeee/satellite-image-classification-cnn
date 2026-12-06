@@ -1,0 +1,8 @@
+{
+    "selected_experiment": "learning_rate",
+    "best_epoch": 29,
+    "selection_metric": "lowest validation loss",
+    "test_images": 559,
+    "test_loss": 0.07422646135091782,
+    "test_accuracy": 0.9767441749572754
+}
